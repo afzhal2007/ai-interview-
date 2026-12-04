@@ -42,13 +42,13 @@ if not st.session_state.afxx_intro_played:
     .afxx-left {
         left: 0;
         transform-origin: left center;
-        animation: openLeft 2s cubic-bezier(.7,0,.2,1) 0.8s forwards;
+        animation: openLeft 4s cubic-bezier(.7,0,.2,1) 0.8s forwards;
     }
 
     .afxx-right {
         right: 0;
         transform-origin: right center;
-        animation: openRight 2s cubic-bezier(.7,0,.2,1) 0.8s forwards;
+        animation: openRight 4s cubic-bezier(.7,0,.2,1) 0.8s forwards;
     }
 
     .afxx-door::after {
