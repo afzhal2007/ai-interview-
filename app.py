@@ -312,7 +312,7 @@ hr {
 """, unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown("<h1 style='text-align:center'>👾 AFXX</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align:center'> ♛ AFXX</h1>", unsafe_allow_html=True)
     st.markdown("<p style='text-align:center;color:#45d99b'>TECHNICAL PROFILE</p>", unsafe_allow_html=True)
     st.markdown("---")
 
